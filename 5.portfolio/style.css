@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: url("bg1.jpg") no-repeat center center fixed;
+    background-size: cover;
+    backdrop-filter: blur(3px);
+    color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+}
+.navbar a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* TOOLBAR */
+.toolbar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+.toolbar button {
+    padding: 10px 20px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+.toolbar button img {
+    height: 20px;
+    margin-right: 8px;
+}
+
+/* CANVAS */
+.canvas {
+    width: 85%;
+    margin: auto;
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SECTIONS */
+.section {
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    cursor: grab;
+}
+.section h2 {
+    margin-top: 0;
+}
+.remove-btn {
+    float: right;
+    cursor: pointer;
+}
+.section img {
+    max-width: 250px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
